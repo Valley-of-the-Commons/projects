@@ -1,0 +1,51 @@
+name: Add a project
+description: List a project in the valley index — it does not have to live in this org
+title: "Project: "
+labels: ["project"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repo URL
+      description: Anywhere — this org, your own account, Gitea, Codeberg, a tarball.
+    validations:
+      required: true
+  - type: input
+    id: oneline
+    attributes:
+      label: One line
+      description: What it does, in a sentence someone outside your session understands.
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which build
+      options:
+        - "1 — Permanent storage node"
+        - "2 — Local archive node"
+        - "3 — P2P wiki / P4P mesh"
+        - "4 — Operational infrastructure"
+        - "Other / cross-cutting"
+    validations:
+      required: true
+  - type: input
+    id: people
+    attributes:
+      label: Who worked on it
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: "AGPL-3.0 / MIT / CC BY-SA 4.0 / CERN-OHL-S / undecided"
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: State
+      options: ["idea", "prototype", "works for us", "handed to the Valley e.V."]
+    validations:
+      required: true
