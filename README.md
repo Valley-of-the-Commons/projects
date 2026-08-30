@@ -33,10 +33,19 @@ into the table.
 
 | Project | What | Who | License | State |
 |---|---|---|---|---|
-| | | | | |
+| [commons-spatial](https://github.com/Valley-of-the-Commons/commons-spatial) | A laser-scanned building you can turn, fly into and click, in 12 KB of JavaScript, plus the point cloud format any engine can read | Jeff Emmett scanned it, Steph Ferrera built the viewer | MIT for the code. **Not the scan**: that declares no licence, so ask Jeff before redistributing it | In daily use at the Hub, and nobody's finished product |
+| [LibreSesh](https://github.com/Valley-of-the-Commons/LibreSesh) | A live schedule board for conferences and unconferences. No accounts: an anonymous cookie and three shared per-event passwords. Node, SQLite and SSE in one process | Marcel Jackisch | MIT | v0.1.0, released 28 Aug |
 
 ## Other / cross-cutting
 
 | Project | What | Who | License | State |
 |---|---|---|---|---|
 | | | | | |
+
+---
+
+Empty rows are not a judgement on the work. This table only knows what somebody
+told it, so if your project is missing it is because the issue has not been
+opened yet, not because it does not count. The four builds are also not a fence:
+if the thing you made sits across two of them, or across none, put it under
+*Other* and say so in your own words.
